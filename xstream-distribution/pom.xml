@@ -57,6 +57,13 @@
           <plugin>
             <groupId>org.codehaus.xsite</groupId>
             <artifactId>xsite-maven-plugin</artifactId>
+            <dependencies>
+              <dependency>
+                <groupId>com.thoughtworks.xstream</groupId>
+                <artifactId>xstream</artifactId>
+                <version>1.4.11.1</version>
+              </dependency>
+            </dependencies>
             <configuration>
               <sourceDirectoryPath>${basedir}/src</sourceDirectoryPath>
               <sitemapPath>content/website.xml</sitemapPath>

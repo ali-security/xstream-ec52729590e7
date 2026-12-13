@@ -1,8 +1,7 @@
 language: java
+dist: focal
 jdk:
-  - oraclejdk8
-  - oraclejdk7
-  - openjdk6
+  - openjdk8
 install: true
 script: "mvn -V -B -e clean package"
 cache:
